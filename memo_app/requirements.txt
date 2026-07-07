@@ -1,0 +1,17 @@
+# ── 手机备忘录 App ───────────────────────────────────────
+# 安装依赖: pip install -r requirements.txt
+
+# 核心框架
+kivy>=2.1.0
+kivymd>=1.1.1
+
+# 跨平台通知（桌面+移动端）
+plyer>=2.1.0
+
+# Android 集成（仅打包时需要）
+# pyjnius>=1.5.0    # Android Java 桥接（Buildozer 自动处理）
+# python-for-android>=2023.0.0  # Buildozer 自动处理
+
+# 开发工具（可选）
+# pytest>=7.0.0
+# black>=22.0.0
